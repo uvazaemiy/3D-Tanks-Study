@@ -16,5 +16,5 @@ public class TankConfig : ScriptableObject
     [Min(0.1f)]
     public float projectileLifetime = 5f;
     
-    public GameObject projectilePrefab;
+    public Projectile projectilePrefab;
 }
