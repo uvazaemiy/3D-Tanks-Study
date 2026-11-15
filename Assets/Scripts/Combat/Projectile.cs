@@ -1,12 +1,13 @@
+using System;
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody))]
 public class Projectile : MonoBehaviour
 {
     private Rigidbody projectileRigidbody;
-    private int damage;
+    private float damage;
     private float lifetime;
-    private Collider ownerCollider;
+    private Collider[] ownerColliders;
     private bool isInitialized;
 
     private void Awake()
@@ -15,22 +16,23 @@ public class Projectile : MonoBehaviour
     }
 
     public void Initialize(
-        int newDamage, 
+        float newDamage, 
         float speed, 
-        float newLifetime
+        float newLifetime,
+        Collider[] newOwnerCollider
         )
     {
         damage = newDamage;
         lifetime = newLifetime;
+        ownerColliders = newOwnerCollider;
+        
         isInitialized = true;
 
-        if (ownerCollider != null &&
+        if (ownerColliders[0] != null &&
             TryGetComponent(out Collider projectileCollider))
         {
-            Physics.IgnoreCollision(
-                projectileCollider,
-                ownerCollider
-            );
+            foreach (Collider col in ownerColliders)
+               Physics.IgnoreCollision(projectileCollider, col);
         }
 
         projectileRigidbody.linearVelocity =
@@ -44,12 +46,15 @@ public class Projectile : MonoBehaviour
         if (!isInitialized)
             return;
 
-        if (collision.collider == ownerCollider)
-            return;
-
-        if (collision.collider.TryGetComponent(out DamageableTarget target))
+        try
         {
+            IDamageable target = collision.collider.GetComponentInParent<IDamageable>();
             target.TakeDamage(damage);
+        }
+        catch (Exception e)
+        {
+            Console.WriteLine(e);
+            throw;
         }
 
         Destroy(gameObject);

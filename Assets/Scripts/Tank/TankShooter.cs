@@ -10,6 +10,7 @@ public class TankShooter : MonoBehaviour
     [Header("Settings")]
     [SerializeField] private TankConfig config;
     [SerializeField] private Transform firePoint;
+    [SerializeField] private Collider[] ownerColliders;
 
     private float nextFireTime;
 
@@ -35,7 +36,8 @@ public class TankShooter : MonoBehaviour
         projectile.Initialize(
             config.damage,
             config.projectileSpeed,
-            config.projectileLifetime
+            config.projectileLifetime,
+            ownerColliders
         );
 
         if (muzzleFlashes[0] != null)

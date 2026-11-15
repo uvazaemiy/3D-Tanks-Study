@@ -1,21 +1,19 @@
 using UnityEngine;
 
-public class DamageableTarget : MonoBehaviour
+public class DamageableTarget : MonoBehaviour, IDamageable
 {
-    [SerializeField] private int maxHealth = 100;
+    [SerializeField] private float maxHealth = 100;
 
-    private int currentHealth;
+    private float currentHealth;
 
     private void Awake()
     {
         currentHealth = maxHealth;
     }
 
-    public void TakeDamage(int damage)
+    public void TakeDamage(float damage)
     {
         currentHealth -= damage;
-
-        Debug.Log($"{name} отримав {damage} шкоди. " + $"Залишилося HP: {currentHealth}");
 
         if (currentHealth <= 0)
             Destroy(gameObject);

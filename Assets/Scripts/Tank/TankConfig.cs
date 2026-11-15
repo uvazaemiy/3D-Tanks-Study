@@ -5,7 +5,7 @@ public class TankConfig : ScriptableObject
 {
     [Header("Weapon")]
     [Min(1)]
-    public int damage = 25;
+    public float damage = 25;
     
     [Min(0.1f)]
     public float projectileSpeed = 18f;
