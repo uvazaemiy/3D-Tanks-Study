@@ -3,35 +3,33 @@ using UnityEngine;
 public class TankShooter : MonoBehaviour
 {
     [Header("Feedback")]
-    [SerializeField] private ParticleSystem[] muzzleFlashes;
-    [SerializeField] private AudioSource audioSource;
-    [SerializeField] private AudioClip shootClip;
+    [SerializeField] protected ParticleSystem[] muzzleFlashes;
+    [SerializeField] protected AudioSource audioSource;
+    [SerializeField] protected AudioClip shootClip;
     
     [Header("Settings")]
-    [SerializeField] private TankConfig config;
-    [SerializeField] private Transform firePoint;
-    [SerializeField] private Collider[] ownerColliders;
+    [SerializeField] protected TankConfig config;
+    [SerializeField] protected Transform[] firePoint;
+    [SerializeField] protected Collider[] ownerColliders;
+    [SerializeField] private bool isPlayer = false;
 
-    private float nextFireTime;
+    protected float nextFireTime;
 
     private void Update()
     {
-        if (Input.GetMouseButtonDown(0))
+        if (isPlayer && Input.GetMouseButtonDown(0))
             TryShoot();
     }
 
-    private void TryShoot()
+    public virtual void TryShoot()
     {
         if (config == null || config.projectilePrefab == null || firePoint == null)
-        {
-            Debug.LogWarning("TankShooter налаштований не повністю.");
             return;
-        }
 
         if (Time.time < nextFireTime)
             return;
 
-        Projectile projectile = Instantiate(config.projectilePrefab, firePoint.position, firePoint.rotation);
+        Projectile projectile = Instantiate(config.projectilePrefab, firePoint[0].position, firePoint[0].rotation);
 
         projectile.Initialize(
             config.damage,

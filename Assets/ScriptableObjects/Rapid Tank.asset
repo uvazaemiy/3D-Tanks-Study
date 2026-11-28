@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8685214d21f6d7c4f962520492cdc7a4, type: 3}
   m_Name: Rapid Tank
   m_EditorClassIdentifier: Assembly-CSharp::TankConfig
-  damage: 10
-  projectileSpeed: 24
-  fireCooldown: 0.25
-  projectileLifetime: 4
+  damage: 17
+  projectileSpeed: 20
+  fireCooldown: 3
+  projectileLifetime: 10
   projectilePrefab: {fileID: 8698373087964069516, guid: cb2f36ad52f7f9642816533d316d8cce, type: 3}

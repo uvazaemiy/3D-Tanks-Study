@@ -53,8 +53,8 @@ public class Projectile : MonoBehaviour
         }
         catch (Exception e)
         {
-            Console.WriteLine(e);
-            throw;
+            /*Console.WriteLine(e);
+            throw;*/
         }
 
         Destroy(gameObject);
