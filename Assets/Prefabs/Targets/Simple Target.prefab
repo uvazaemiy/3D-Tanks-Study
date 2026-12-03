@@ -48,6 +48,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DamageableTarget
   maxHealth: 100
+  currentHealth: 0
+  Score: 10
 --- !u!33 &1755683436209653860
 MeshFilter:
   m_ObjectHideFlags: 0

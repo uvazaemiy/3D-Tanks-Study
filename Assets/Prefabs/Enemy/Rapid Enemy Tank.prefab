@@ -24180,8 +24180,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TankHealth
   maxHealth: 100
-  resist: 30
   currentHealth: 0
+  Score: 150
+  resist: 30
+  ScoreMultiplier: 1
 --- !u!195 &6323282204039207282
 NavMeshAgent:
   m_ObjectHideFlags: 0
