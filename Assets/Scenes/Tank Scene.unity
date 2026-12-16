@@ -197,6 +197,7 @@ GameObject:
   - component: {fileID: 15634400}
   - component: {fileID: 15634399}
   - component: {fileID: 15634398}
+  - component: {fileID: 15634401}
   m_Layer: 0
   m_Name: Building Ref (2)
   m_TagString: Untagged
@@ -297,6 +298,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 15634396}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &15634401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 15634396}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 0, g: 0, b: 0, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1001 &16156564
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1006,6 +1022,7 @@ GameObject:
   - component: {fileID: 188067054}
   - component: {fileID: 188067053}
   - component: {fileID: 188067052}
+  - component: {fileID: 188067055}
   m_Layer: 0
   m_Name: Building Ref (1)
   m_TagString: Untagged
@@ -1106,6 +1123,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 188067050}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &188067055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188067050}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 0, g: 0, b: 0, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1001 &204329340
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1184,6 +1216,7 @@ GameObject:
   - component: {fileID: 218513843}
   - component: {fileID: 218513842}
   - component: {fileID: 218513841}
+  - component: {fileID: 218513845}
   m_Layer: 0
   m_Name: Building Ref
   m_TagString: Untagged
@@ -1284,6 +1317,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1303967689}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &218513845
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 218513840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 0, g: 0.33084, b: 1, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1 &240459549
 GameObject:
   m_ObjectHideFlags: 0
@@ -1296,6 +1344,7 @@ GameObject:
   - component: {fileID: 240459553}
   - component: {fileID: 240459552}
   - component: {fileID: 240459551}
+  - component: {fileID: 240459554}
   m_Layer: 0
   m_Name: Building Ref (1)
   m_TagString: Untagged
@@ -1396,6 +1445,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 240459549}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &240459554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 240459549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 0, g: 0.33084, b: 1, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1001 &243703072
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1641,6 +1705,7 @@ GameObject:
   - component: {fileID: 290835569}
   - component: {fileID: 290835568}
   - component: {fileID: 290835567}
+  - component: {fileID: 290835570}
   m_Layer: 0
   m_Name: Building Ref (1)
   m_TagString: Untagged
@@ -1741,6 +1806,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 290835565}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &290835570
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 290835565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 0, g: 1, b: 0.04351747, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1001 &302989687
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2289,7 +2369,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 410087039}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 2
@@ -2341,7 +2421,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -3268,6 +3348,7 @@ GameObject:
   - component: {fileID: 717742102}
   - component: {fileID: 717742101}
   - component: {fileID: 717742100}
+  - component: {fileID: 717742103}
   m_Layer: 0
   m_Name: Building Ref (2)
   m_TagString: Untagged
@@ -3368,6 +3449,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 717742098}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &717742103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 717742098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 0, g: 1, b: 0.04351747, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1001 &722679120
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3806,6 +3902,7 @@ GameObject:
   - component: {fileID: 828152835}
   - component: {fileID: 828152834}
   - component: {fileID: 828152833}
+  - component: {fileID: 828152836}
   m_Layer: 0
   m_Name: Building Ref (2)
   m_TagString: Untagged
@@ -3906,6 +4003,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 828152831}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &828152836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 828152831}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 0, g: 0.33084, b: 1, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -4165,6 +4277,7 @@ GameObject:
   - component: {fileID: 974338856}
   - component: {fileID: 974338855}
   - component: {fileID: 974338854}
+  - component: {fileID: 974338857}
   m_Layer: 0
   m_Name: Building Ref
   m_TagString: Untagged
@@ -4265,6 +4378,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 974338852}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &974338857
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 974338852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 0, g: 0, b: 0, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1001 &1022553320
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4669,6 +4797,7 @@ GameObject:
   - component: {fileID: 1200658380}
   - component: {fileID: 1200658379}
   - component: {fileID: 1200658378}
+  - component: {fileID: 1200658381}
   m_Layer: 0
   m_Name: Building Ref
   m_TagString: Untagged
@@ -4769,6 +4898,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1200658376}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1200658381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1200658376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 0, g: 1, b: 0.04351747, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1 &1204606096
 GameObject:
   m_ObjectHideFlags: 0
@@ -5523,6 +5667,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -5764,6 +5909,7 @@ GameObject:
   - component: {fileID: 1525426363}
   - component: {fileID: 1525426362}
   - component: {fileID: 1525426361}
+  - component: {fileID: 1525426364}
   m_Layer: 0
   m_Name: Building Ref (1)
   m_TagString: Untagged
@@ -5864,6 +6010,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1525426359}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1525426364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525426359}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 1, g: 0, b: 0, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1001 &1541339513
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7065,6 +7226,7 @@ GameObject:
   - component: {fileID: 2038821593}
   - component: {fileID: 2038821592}
   - component: {fileID: 2038821591}
+  - component: {fileID: 2038821594}
   m_Layer: 0
   m_Name: Building Ref
   m_TagString: Untagged
@@ -7165,6 +7327,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2038821589}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &2038821594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2038821589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 1, g: 0, b: 0, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1001 &2070939625
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7470,6 +7647,7 @@ GameObject:
   - component: {fileID: 2090371382}
   - component: {fileID: 2090371381}
   - component: {fileID: 2090371380}
+  - component: {fileID: 2090371383}
   m_Layer: 0
   m_Name: Building Ref (2)
   m_TagString: Untagged
@@ -7570,6 +7748,21 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2090371378}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &2090371383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090371378}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 128ce5b0461274d499f72e0c62c2916f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ChangeColor
+  _newColor: {r: 1, g: 0, b: 0, a: 0}
+  _time: 3
+  _currentColor: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1001 &2100325936
 PrefabInstance:
   m_ObjectHideFlags: 0
